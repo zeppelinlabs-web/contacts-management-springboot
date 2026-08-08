@@ -1,0 +1,7 @@
+spring:
+  config:
+    import: optional:file:./.env[.properties]
+    activate:
+      on-profile: local
+  datasource:
+    url: ${DB_URL}
